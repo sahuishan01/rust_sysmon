@@ -1,0 +1,10 @@
+[package]
+name = "rust_sysmon"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+crossterm = "*"
+tui = "*"
+sysinfo = "*"
+tokio ={version="*", features=["full"]}
